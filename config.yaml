@@ -1,0 +1,17 @@
+base_url: https://www.gov.cn/zhengce/xxgk/gjgzk/index.htm
+api_base_url: https://sousuoht.www.gov.cn
+api_endpoint: /athena/forward/BD8730CDDA12515E2D9E1B21AA11C0D6
+request_timeout: 30
+request_delay_seconds: 2
+max_retries: 3
+concurrency: 1
+page_size: 7
+user_agent: LVXLAW-Regulations-Research/1.0
+sample:
+  departmental_limit: 20
+  local_government_limit: 20
+bulk:
+  approved: false
+  resume: true
+  max_records: null
+

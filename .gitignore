@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+logs/*.log
+data/raw/api_responses/*.json
+data/raw/html/*.html
+data/documents/**/*
+data/processed/*
+data/failed/*
+data/checkpoints/*
+reports/screenshots/*
+index_live.html
+index_live.js
+

@@ -1,0 +1,21 @@
+{
+  "request": {
+    "code": "string",
+    "preference": "uuid string",
+    "searchFields": [{"fieldName": "string", "searchWord": "string", "searchType": "TERM", "withHighLight": "boolean"}],
+    "sorts": [{"sortField": "string", "sortOrder": "ASC|DESC"}],
+    "resultFields": ["string"],
+    "trackTotalHits": "string boolean",
+    "granularity": "string",
+    "tableName": "string",
+    "pageSize": "integer",
+    "pageNo": "integer"
+  },
+  "response": {
+    "result.data.pager": {"pageCount": "integer", "total": "integer", "pageNo": "integer", "pageSize": "integer"},
+    "result.data.list": "array of regulation field maps",
+    "result.data.spendTime": "number",
+    "resultCode": {"cnMsg": "boolean|string", "code": "integer|string"}
+  }
+}
+
